@@ -101,7 +101,7 @@ header nav a:focus-visible {
 
 .employee-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: var(--employee-grid-columns, repeat(3, minmax(0, 1fr)));
     gap: 1rem;
 }
 
@@ -183,7 +183,7 @@ header nav a:focus-visible {
 }
 
 h1 {
-    position: absolute;
+    position: var(--page-heading-position, absolute);
     top: 20px;
     width: 100%;
     padding: 16px;
@@ -194,11 +194,11 @@ h1 {
 }
 
 .hero article {
-    position: absolute;
+    position: var(--hero-article-position, absolute);
     bottom: 0;
     left: 0;
     right: 0;
-    margin: 16px;
+    margin: var(--hero-article-margin, 16px);
     background-color: #eef6f8;
     border-left: 6px solid var(--secondary-color);
 }
@@ -232,7 +232,7 @@ main > section h2 {
 
 .history {
     display: grid;
-    grid-template-columns: 1fr minmax(160px, 240px) 1fr;
+    grid-template-columns: var(--history-columns, 1fr minmax(160px, 240px) 1fr);
     gap: 20px;
     align-items: center;
 }
@@ -250,7 +250,7 @@ main > section h2 {
 
 .adventure {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: var(--adventure-columns, repeat(3, minmax(0, 1fr)));
     gap: 20px;
 }
 
@@ -300,21 +300,21 @@ footer {
         justify-content: center;
     }
 
-    header nav ul {
+    .site-header nav ul {
         justify-content: center;
     }
 
-    h1 {
-        position: static;
+    main > h1 {
+        --page-heading-position: static;
     }
 
-    .hero article {
-        position: static;
-        margin: 0;
+    .hero > article {
+        --hero-article-position: static;
+        --hero-article-margin: 0;
     }
 
-    .history {
-        grid-template-columns: 1fr;
+    main > .history {
+        --history-columns: 1fr;
     }
 
     .history h2,
@@ -322,16 +322,16 @@ footer {
         grid-column: auto;
     }
 
-    .history img {
+    main > .history img {
         max-width: 360px;
         margin: 0 auto;
     }
 
-    .adventure {
-        grid-template-columns: 1fr;
+    main > .adventure {
+        --adventure-columns: 1fr;
     }
 
-    .employee-grid {
-        grid-template-columns: 1fr;
+    .employee-profiles .employee-grid {
+        --employee-grid-columns: 1fr;
     }
 }
