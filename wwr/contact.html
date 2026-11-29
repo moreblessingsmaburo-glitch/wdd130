@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact Rapid Rush Rafting for trip information and reservations.">
+    <meta name="author" content="Moreblessings Maburo">
+    <title>Contact Us | Rapid Rush Rafting</title>
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            <img src="images/z-downriver.png" alt="Rapid Rush Rafting logo">
+        </a>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contact Us</h1>
+        <section class="contact-info">
+            <h2>Rapid Rush Rafting</h2>
+            <address>
+                <!-- Add the company street address here. -->
+            </address>
+            <p>Phone: <a href="tel:"><!-- Add a phone number here. --></a></p>
+            <p>Email: <a href="mailto:"><!-- Add the company email here. --></a></p>
+        </section>
+
+        <section class="location">
+            <h2>Find Us</h2>
+            <!-- Add a Google Maps embed iframe here; give it a descriptive title and small dimensions. -->
+        </section>
+
+        <section class="employee-profiles">
+            <h2>Meet Our Team</h2>
+            <div class="employee-grid">
+                <figure>
+                    <!-- Replace this placeholder source with a portrait photo you add to wwr/images/. -->
+                    <img src="images/employee-guide.jpg" alt="Portrait of an employee">
+                    <figcaption><!-- Add employee name — River Guide --></figcaption>
+                </figure>
+                <figure>
+                    <!-- Replace this placeholder source with a portrait photo you add to wwr/images/. -->
+                    <img src="images/employee-safety.jpg" alt="Portrait of an employee">
+                    <figcaption><!-- Add employee name — Safety Coordinator --></figcaption>
+                </figure>
+                <figure>
+                    <!-- Replace this placeholder source with a portrait photo you add to wwr/images/. -->
+                    <img src="images/employee-reservations.jpg" alt="Portrait of an employee">
+                    <figcaption><!-- Add employee name — Reservations Manager --></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="contact-form-section">
+            <h2>Send Us a Message</h2>
+            <form class="contact-form" action="#" method="post">
+                <label for="visitor-name">Your name</label>
+                <input type="text" id="visitor-name" name="name" required>
+
+                <label for="visitor-email">Your email address</label>
+                <input type="email" id="visitor-email" name="email" required>
+
+                <fieldset>
+                    <legend>Purpose of your message</legend>
+                    <label><input type="radio" name="purpose" value="general-inquiry" required> General Inquiry</label>
+                    <label><input type="radio" name="purpose" value="reservation-question"> Reservation Question</label>
+                    <label><input type="radio" name="purpose" value="website-suggestion"> Website Suggestion</label>
+                </fieldset>
+
+                <label for="visitor-message">Message</label>
+                <textarea id="visitor-message" name="message" rows="5" required></textarea>
+
+                <label class="newsletter-label">
+                    <input type="checkbox" name="newsletter">
+                    Please subscribe me to the monthly newsletter
+                </label>
+
+                <button class="submit-button" type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;2026 | Rapid Rush Rafting | Slovakia</p>
+
+        <nav class="socialmedia" aria-label="Social media">
+            <a href="https://facebook.com">
+                <img src="images/facebook.svg" alt="Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.svg" alt="LinkedIn">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.svg" alt="Instagram">
+            </a>
+        </nav>
+    </footer>
+
+</body>
+
+
+</html>
