@@ -84,6 +84,14 @@ header nav a:focus-visible {
     text-align: center;
 }
 
+.location iframe {
+    display: block;
+    width: min(100%, 400px);
+    height: 250px;
+    margin: 0 auto;
+    border: 0;
+}
+
 .contact-content {
     display: grid;
     grid-template-columns: 1fr 1fr;
