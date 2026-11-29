@@ -81,16 +81,16 @@
 
                 <fieldset>
                     <legend>Purpose of your message</legend>
-                    <label><input type="radio" name="purpose" value="general-inquiry" required> General Inquiry</label>
-                    <label><input type="radio" name="purpose" value="reservation-question"> Reservation Question</label>
-                    <label><input type="radio" name="purpose" value="website-suggestion"> Website Suggestion</label>
+                    <label for="purpose-general"><input type="radio" id="purpose-general" name="purpose" value="general-inquiry" required> General Inquiry</label>
+                    <label for="purpose-reservation"><input type="radio" id="purpose-reservation" name="purpose" value="reservation-question"> Reservation Question</label>
+                    <label for="purpose-suggestion"><input type="radio" id="purpose-suggestion" name="purpose" value="website-suggestion"> Website Suggestion</label>
                 </fieldset>
 
                 <label for="visitor-message">Message</label>
                 <textarea id="visitor-message" name="message" rows="5" required></textarea>
 
-                <label class="newsletter-label">
-                    <input type="checkbox" name="newsletter">
+                <label class="newsletter-label" for="newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter">
                     Please subscribe me to the monthly newsletter
                 </label>
 

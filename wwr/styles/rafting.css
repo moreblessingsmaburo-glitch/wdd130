@@ -295,41 +295,43 @@ footer {
 }
 
 /* Small screens: stack the overlay under the image */
-@media (max-width: 600px) header {
-    justify-content: center;
-}
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+    }
 
-header nav ul {
-    justify-content: center;
-}
+    header nav ul {
+        justify-content: center;
+    }
 
-h1 {
-    position: static;
-}
+    h1 {
+        position: static;
+    }
 
-.hero article {
-    position: static;
-    margin: 0;
-}
+    .hero article {
+        position: static;
+        margin: 0;
+    }
 
-.history {
-    grid-template-columns: 1fr;
-}
+    .history {
+        grid-template-columns: 1fr;
+    }
 
-.history h2,
-.adventure h2 {
-    grid-column: auto;
-}
+    .history h2,
+    .adventure h2 {
+        grid-column: auto;
+    }
 
-.history img {
-    max-width: 360px;
-    margin: 0 auto;
-}
+    .history img {
+        max-width: 360px;
+        margin: 0 auto;
+    }
 
-.adventure {
-    grid-template-columns: 1fr;
-}
+    .adventure {
+        grid-template-columns: 1fr;
+    }
 
-.employee-grid {
-    grid-template-columns: 1fr;
+    .employee-grid {
+        grid-template-columns: 1fr;
+    }
 }
