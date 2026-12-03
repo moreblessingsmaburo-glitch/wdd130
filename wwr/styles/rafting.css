@@ -183,7 +183,7 @@ header nav a:focus-visible {
 }
 
 h1 {
-    position: var(--page-heading-position, absolute);
+    position: absolute;
     top: 20px;
     width: 100%;
     padding: 16px;
@@ -194,7 +194,7 @@ h1 {
 }
 
 .hero article {
-    position: var(--hero-article-position, absolute);
+    position: absolute;
     bottom: 0;
     left: 0;
     right: 0;
