@@ -1,15 +1,79 @@
+* {
+    box-sizing: border-box;
+}
+
 .callout {
-    /* write declarations here */
+    position: relative;
+    width: min(100%, 850px);
+    min-height: 570px;
+    padding: 64px 29px 25px;
+    color: #f7f3e8;
+    background: #254a7b;
+    font-family: Georgia, "Times New Roman", serif;
 }
 
 .callout img {
-    /* write declarations here */
+    float: right;
+    width: 212px;
+    height: 212px;
+    margin: -31px 2px 18px 24px;
+    padding: 5px;
+    border: 2px solid #d5d5d5;
+    background: #111;
+    object-fit: cover;
 }
 
 blockquote {
-    /* write declarations here */
+    font-size: clamp(20px, 3.2vw, 32px);
+    line-height: 1.18;
+}
+
+blockquote p {
+    margin: 0 0 34px;
+}
+
+blockquote p:first-child {
+    max-width: 570px;
 }
 
 cite {
-    /* write declarations here */
+    position: absolute;
+    right: 29px;
+    bottom: 25px;
+    left: 29px;
+    padding-top: 8px;
+    border-top: 3px dotted #b9c9dd;
+    font-size: 24px;
+    font-style: italic;
+    text-align: right;
+}
+
+@media (max-width: 600px) {
+    .callout {
+        min-height: 0;
+        padding: 24px 20px;
+    }
+
+    .callout img {
+        float: none;
+        display: block;
+        width: 150px;
+        height: 150px;
+        margin: 0 0 22px auto;
+    }
+
+    blockquote {
+        font-size: 21px;
+    }
+
+    blockquote p {
+        margin-bottom: 24px;
+    }
+
+    cite {
+        position: static;
+        display: block;
+        margin-top: 28px;
+        font-size: 19px;
+    }
 }
