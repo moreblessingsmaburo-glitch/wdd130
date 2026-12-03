@@ -1,0 +1,49 @@
+main {
+    max-width: 840px;
+    margin: 0 auto;
+}
+
+nav {
+    background-color: #264653;
+    padding: 1rem;
+}
+
+nav a {
+    display: block;
+    padding: 0.5rem;
+    color: #fff;
+}
+
+h1 {
+    color: #055a05;
+}
+
+main img {
+    width: 150px;
+    height: auto;
+}
+
+aside {
+    width: 20rem;
+    margin: 1rem;
+    padding: 1rem;
+    border: 1px solid rgb(0 0 0 / 0.2);
+    background-color: #eef6f8;
+    color: #264653;
+    text-align: center;
+}
+
+aside img {
+    width: 200px;
+    height: auto;
+}
+
+p {
+    padding: 0;
+}
+
+footer {
+    margin-top: 15px;
+    border-top: 1px solid #000;
+    text-align: center;
+}
