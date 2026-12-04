@@ -33,7 +33,7 @@ footer {
 
 h1,
 h2 {
-    font-family: var(--heading-font);
+    font-family: "Times New Roman", Georgia, serif;
     color: var(--primary-color);
 }
 
@@ -246,7 +246,7 @@ main > section h2 {
 
 .history {
     display: grid;
-    grid-template-columns: var(--history-columns, 1fr minmax(160px, 240px) 1fr);
+    grid-template-columns: 1fr minmax(160px, 240px) 1fr;
     gap: 20px;
     align-items: center;
 }
@@ -457,7 +457,7 @@ footer {
     }
 
     main > .history {
-        --history-columns: 1fr;
+        grid-template-columns: 1fr;
     }
 
     .history h2,
