@@ -33,7 +33,7 @@ footer {
 
 h1,
 h2 {
-    font-family: "Times New Roman", Georgia, serif;
+    font-family: var(--heading-font);
     color: var(--primary-color);
 }
 
