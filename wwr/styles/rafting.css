@@ -33,7 +33,7 @@ footer {
 
 h1,
 h2 {
-    font-family: var(--heading-font);
+    font-family: "Times New Roman", Georgia, serif;
     color: var(--primary-color);
 }
 
@@ -87,15 +87,11 @@ header nav a {
     border-radius: 4px;
 }
 
-header nav a[href]:hover,
-header nav a[href]:focus-visible {
+header nav a:hover,
+header nav a:focus-visible {
     color: #fff;
     border-color: var(--secondary-color);
     background-color: var(--accent1-color);
-}
-
-header nav a:not([href]) {
-    cursor: default;
 }
 
 .contact-info {
